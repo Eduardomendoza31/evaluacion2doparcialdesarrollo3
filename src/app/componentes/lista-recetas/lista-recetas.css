@@ -1,0 +1,52 @@
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.acciones-superior {
+  margin-bottom: 15px;
+}
+
+.acciones-superior button {
+  margin-right: 8px;
+}
+
+.lista-recetas {
+  list-style: none;
+  padding: 0;
+}
+
+.item-receta {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo {
+  font-weight: bold;
+}
+
+.estrella {
+  color: gold;
+  margin-left: 4px;
+}
+
+.descripcion {
+  margin: 8px 0;
+}
+
+.acciones button {
+  margin-right: 5px;
+}
+
+.mensaje-vacio {
+  font-style: italic;
+  color: #666;
+}

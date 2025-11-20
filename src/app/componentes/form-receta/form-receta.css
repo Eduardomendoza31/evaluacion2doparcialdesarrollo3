@@ -1,0 +1,24 @@
+.form-receta {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+}
+
+.fila {
+  display: flex;
+  gap: 6px;
+}
+
+.acciones-form {
+  margin-top: 10px;
+}
+
+.acciones-form button {
+  margin-right: 6px;
+}

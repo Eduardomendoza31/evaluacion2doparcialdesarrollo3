@@ -1,0 +1,34 @@
+<h2 *ngIf="!soloFavoritos">Lista de Recetas</h2>
+<h2 *ngIf="soloFavoritos">Recetas Favoritas</h2>
+
+<div class="acciones-superior">
+  <button (click)="irAgregar()">Agregar receta</button>
+  <button (click)="verTodas()">Ver todas</button>
+  <button (click)="verFavoritos()">Ver favoritas</button>
+</div>
+
+<div *ngIf="recetas.length === 0" class="mensaje-vacio">
+  No hay recetas para mostrar.
+</div>
+
+<ul *ngIf="recetas.length > 0" class="lista-recetas">
+  <li *ngFor="let receta of recetas" class="item-receta">
+    <div class="cabecera">
+      <span class="titulo">
+        {{ receta.titulo }}
+        <span *ngIf="receta.favorita" class="estrella">★</span>
+      </span>
+      <button class="btn-favorito" (click)="toggleFavorita(receta.id)">
+        {{ receta.favorita ? 'Quitar de favoritos' : 'Marcar favorita' }}
+      </button>
+    </div>
+
+    <p class="descripcion">{{ receta.descripcion }}</p>
+
+    <div class="acciones">
+      <button (click)="verDetalle(receta.id)">Ver detalle</button>
+      <button (click)="editar(receta.id)">Editar</button>
+      <button (click)="eliminar(receta.id)">Eliminar</button>
+    </div>
+  </li>
+</ul>

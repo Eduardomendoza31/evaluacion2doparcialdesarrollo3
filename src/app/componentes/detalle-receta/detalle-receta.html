@@ -1,0 +1,20 @@
+<div *ngIf="!receta">
+  No se encontró la receta.
+</div>
+
+<div *ngIf="receta">
+  <h2>{{ receta.titulo }}</h2>
+  <p>{{ receta.descripcion }}</p>
+
+  <h3>Ingredientes</h3>
+  <ul>
+    <li *ngFor="let ing of receta.ingredientes">{{ ing }}</li>
+  </ul>
+
+  <h3>Pasos de preparación</h3>
+  <ol>
+    <li *ngFor="let paso of receta.pasos">{{ paso }}</li>
+  </ol>
+
+  <button (click)="volver()">Volver</button>
+</div>

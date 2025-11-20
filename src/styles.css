@@ -1,0 +1,70 @@
+
+
+/* Reset visual */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo suave y limpio */
+body {
+  background: #fffaf3; /* color crema suave */
+  padding: 20px;
+  color: #333;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  color: #b3541e; /* tono café cálido */
+  margin-bottom: 10px;
+}
+
+/* Botones generales */
+button {
+  padding: 7px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+/* Botón agregar/guardar (verde suave) */
+.btn-primario {
+  background: #28a745;
+  color: white;
+}
+.btn-primario:hover {
+  background: #1e7c33;
+}
+
+/* Botón eliminar (rojo suave) */
+.btn-eliminar {
+  background: #d9534f;
+  color: white;
+}
+.btn-eliminar:hover {
+  background: #a7322e;
+}
+
+/* Botón favorito (estrella) */
+.btn-favorito {
+  background: #f3b918;
+  color: white;
+}
+.btn-favorito:hover {
+  background: #d39a0d;
+}
+
+/* Tarjetas (para mostrar recetas o detalles) */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  margin-bottom: 15px;
+}
+/* You can add global styles to this file, and also import other style files */
